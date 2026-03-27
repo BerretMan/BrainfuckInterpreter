@@ -1,0 +1,27 @@
+.Dd March 26, 2026
+.Dt BF 1
+.Os
+.Sh NAME
+.Nm bf
+.Nd minimalist interpreter for BrainFuck's language
+.Sh SYNOPSIS
+.Nm
+.Op Fl h
+.Op Fl f Ar file
+.Op Ar file
+.Sh DESCRIPTION
+.Nm
+interprets BrainFuck code in the terminal.
+.Pp
+.Bl -tag -width -indent    
+.It Fl f Ar file
+Specifies the source file to execute.
+.It Fl h
+Displays the man page and exits the program.
+.El                        
+Use the explicit flag:
+.Pp
+.Dl % ./bf -f hello.bf
+.Sh AUTHORS
+The interpreter was written by
+.An BerretMan.
